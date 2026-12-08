@@ -1,0 +1,7 @@
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\bin\Debug\ControldeProcesos_ED.exe.config
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\bin\Debug\ControldeProcesos_ED.exe
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\bin\Debug\ControldeProcesos_ED.pdb
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\obj\Debug\ControldeProcesos_ED.csproj.AssemblyReference.cache
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\obj\Debug\ControldeProcesos_ED.csproj.CoreCompileInputs.cache
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\obj\Debug\ControldeProcesos_ED.exe
+C:\Users\Julio Ramírez\OneDrive\Documentos\Repositorio Unidad 3\ControldeProcesos_ED\ControldeProcesos_ED\obj\Debug\ControldeProcesos_ED.pdb
